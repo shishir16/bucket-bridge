@@ -1,0 +1,5 @@
+PyQt6>=6.7.0
+google-cloud-storage>=2.18.0
+paramiko>=3.4.0
+pyinstaller>=6.10.0
+pytest>=8.0.0
