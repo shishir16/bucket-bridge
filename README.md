@@ -99,3 +99,9 @@ The distributable folder will be created at:
 ```powershell
 .\venv\Scripts\pytest.exe -v
 ```
+
+---
+
+## License
+
+This project is licensed under the **MIT License** — free for anyone to use, modify, and distribute. See [LICENSE](LICENSE) for the full text.

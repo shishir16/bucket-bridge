@@ -73,9 +73,10 @@ def build_executable(onefile: bool = False) -> Path:
         raise RuntimeError(f"Expected executable was not generated: {exe_path}")
 
     if not onefile:
-        readme_src = ROOT_DIR / "README.md"
-        if readme_src.is_file():
-            shutil.copy2(readme_src, DIST_DIR / APP_NAME / "README.md")
+        for doc_name in ("README.md", "LICENSE"):
+            doc_src = ROOT_DIR / doc_name
+            if doc_src.is_file():
+                shutil.copy2(doc_src, DIST_DIR / APP_NAME / doc_name)
 
         dll_count = len(list((DIST_DIR / APP_NAME).rglob("*.dll")))
         subdir_count = len([p for p in (DIST_DIR / APP_NAME).iterdir() if p.is_dir()])
